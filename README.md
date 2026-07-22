@@ -69,14 +69,6 @@
 
 ---
 
-## 📈 Actividad
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DiegoPorrasZela&theme=tokyo-night&color=4682B4"/>
-</p>
-
----
-
 ## 📫 Contacto
 
 📧 porraszeladiego@gmail.com  
